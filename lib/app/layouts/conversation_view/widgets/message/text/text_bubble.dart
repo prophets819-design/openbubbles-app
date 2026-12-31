@@ -125,6 +125,21 @@ class _TextBubbleState extends CustomState<TextBubble, void, MessageWidgetContro
             ? (selected ? context.theme.colorScheme.tertiaryContainer : context.theme.colorScheme.primary)
             : null,
         decoration: message.isFromMe! || message.isBigEmoji ? null : BoxDecoration(
+                border: Border.all(
+                  color: Theme.of(context).brightness == Brightness.dark
+                      ? Colors.white.withOpacity(0.22)
+                      : Colors.white.withOpacity(0.65),
+                  width: 0.9,
+                ),
+                boxShadow: [
+                  BoxShadow(
+                    color: Colors.black.withOpacity(
+                      Theme.of(context).brightness == Brightness.dark ? 0.25 : 0.06
+                    ),
+                    blurRadius: 12,
+                    offset: const Offset(0, 4),
+                  ),
+                ],
           gradient: LinearGradient(
             begin: AlignmentDirectional.bottomCenter,
             end: AlignmentDirectional.topCenter,

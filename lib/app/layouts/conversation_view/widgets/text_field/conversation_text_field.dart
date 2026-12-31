@@ -588,9 +588,9 @@ class ConversationTextFieldState extends CustomState<ConversationTextField, void
                                                     decoration: BoxDecoration(
                                                       border: Border.fromBorderSide(BorderSide(
                                                         color: context.theme.colorScheme.outline,
-                                                        width: 1,
+                                                        width: 0.85,
                                                       )),
-                                                      borderRadius: BorderRadius.circular(20),
+                                                      borderRadius: BorderRadius.circular(26),
                                                       color: context.theme.colorScheme.properSurface,
                                                     ),
                                                   );
@@ -864,11 +864,11 @@ class TextFieldComponentState extends State<TextFieldComponent> {
                     color: (isRecording & iOS) ? context.theme.colorScheme.primary.withOpacity(1.0) : context.theme.colorScheme.properSurface,
                     width: 1.5,
                   )),
-                  borderRadius: BorderRadius.circular(20),
+                  borderRadius: BorderRadius.circular(26),
                 )
               : BoxDecoration(
                   color: context.theme.colorScheme.properSurface,
-                  borderRadius: BorderRadius.circular(20),
+                  borderRadius: BorderRadius.circular(26),
                 ),
           clipBehavior: Clip.antiAlias,
           child: AnimatedSize(

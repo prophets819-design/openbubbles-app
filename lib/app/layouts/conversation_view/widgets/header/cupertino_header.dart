@@ -65,7 +65,7 @@ class CupertinoHeader extends StatelessWidget implements PreferredSizeWidget {
     return ClipRect(
       child: BackdropFilter(
           filter: ImageFilter.compose(
-              outer: ImageFilter.blur(sigmaX: 30, sigmaY: 30),
+              outer: ImageFilter.blur(sigmaX: 28, sigmaY: 28),
               inner: ColorFilter.matrix(
                 CupertinoTheme.maybeBrightnessOf(context) == Brightness.dark ? darkMatrix : lightMatrix,
               )),
@@ -75,7 +75,7 @@ class CupertinoHeader extends StatelessWidget implements PreferredSizeWidget {
                 children: [
               Expanded(child: Container(
                 decoration: BoxDecoration(
-                  color: context.theme.colorScheme.properSurface.withOpacity(0.7),
+                  color: context.theme.colorScheme.properSurface.withOpacity(0.45),
                   border: Border(
                     bottom: BorderSide(color: context.theme.colorScheme.properSurface.darkenAmount(0.25), width: 0.5),
                   ),
